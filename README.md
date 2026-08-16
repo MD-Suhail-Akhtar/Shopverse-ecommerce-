@@ -1,12 +1,10 @@
 # 🛍️ ShopVerse — Production Full-Stack MERN E-Commerce Platform
 
-[![Node.js](https://img.shields.io/badge/Node.js-v20+-green.svg)](https://nodejs.org/)
-[![Express.js](https://img.shields.io/badge/Express.js-5.x-lightgrey.svg)](https://expressjs.com/)
-[![React](https://img.shields.io/badge/React-19.x-blue.svg)](https://react.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8.svg)](https://tailwindcss.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose_9.x-green.svg)](https://www.mongodb.com/)
-[![Stripe](https://img.shields.io/badge/Stripe-Test_Mode-6366f1.svg)](https://stripe.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://shopverse-ecommerce-taupe.vercel.app)
+[![API Status](https://img.shields.io/badge/Backend_API-Render-46E3B7?style=for-the-badge&logo=render)](https://shopverse-ecommerce-taupe.vercel.app)
+
+🔗 **Live Website**: [https://shopverse-ecommerce-taupe.vercel.app](https://shopverse-ecommerce-taupe.vercel.app)  
+🔗 **GitHub Repository**: [https://github.com/MD-Suhail-Akhtar/Shopverse-ecommerce-](https://github.com/MD-Suhail-Akhtar/Shopverse-ecommerce-)
 
 ---
 
